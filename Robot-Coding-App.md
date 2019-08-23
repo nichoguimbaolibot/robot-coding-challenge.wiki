@@ -6,6 +6,10 @@ In order to run the application we need to install the following:
 * Node.js(https://nodejs.org/en/download/)
 * Sass(https://sass-lang.com/install)
 
+And after installing the requirements.
+
+run ```npm install``` inside the directory
+
 ## Q: How do I start the application?
 
 ### You can start the application by using this command:
@@ -15,7 +19,6 @@ In order to run the application we need to install the following:
 ## Q: How to run a test?
 
 * npm run test
-* yarn start
 
 ## Folder Structure
 ``` 
@@ -56,4 +59,13 @@ In order to run the application we need to install the following:
 
 ***utils*** - This is the place to put files that get copied and pasted between many different projects. Things like vanilla JavaScript functions and classes, higher-order components, and other utilities.
 
+## STANDARDS 
+
+- [MaintainableCSS](https://maintainablecss.com/)
+
+- [Reasonable System for CSS Stylesheet Structure.](https://rscss.io/)
+
+- [RULES OF REACT HOOKS](https://reactjs.org/docs/hooks-rules.html)
+
+- [CRUV](http://jamesknelson.com/cruv-react-project-structure/)
 
