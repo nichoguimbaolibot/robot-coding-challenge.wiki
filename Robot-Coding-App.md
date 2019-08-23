@@ -20,6 +20,16 @@ run ```npm install``` inside the directory
 
 * npm run test
 
+## STANDARDS 
+
+- [MaintainableCSS](https://maintainablecss.com/)
+
+- [Reasonable System for CSS Stylesheet Structure.](https://rscss.io/)
+
+- [RULES OF REACT HOOKS](https://reactjs.org/docs/hooks-rules.html)
+
+- [CRUV](http://jamesknelson.com/cruv-react-project-structure/)
+
 ## Folder Structure
 ``` 
   -src
@@ -58,16 +68,6 @@ run ```npm install``` inside the directory
    ```  -components - a subset of components that are being used for a specific container. ```
 
 ***utils*** - This is the place to put files that get copied and pasted between many different projects. Things like vanilla JavaScript functions and classes, higher-order components, and other utilities.
-
-## STANDARDS 
-
-- [MaintainableCSS](https://maintainablecss.com/)
-
-- [Reasonable System for CSS Stylesheet Structure.](https://rscss.io/)
-
-- [RULES OF REACT HOOKS](https://reactjs.org/docs/hooks-rules.html)
-
-- [CRUV](http://jamesknelson.com/cruv-react-project-structure/)
 
 # What is Naming Conventions?
 Naming conventions are general rules applied when creating text scripts for software programming. They have many different purposes, such as adding clarity and uniformity to scripts, readability for third-party applications, and functionality in certain languages and applications. They range from capitalization and punctuation to adding symbols and identifiers to signify certain functions.
