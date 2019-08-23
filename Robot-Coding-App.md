@@ -33,11 +33,27 @@ In order to run the application we need to install the following:
       -globallyReusableComponent
     -constant
     -containers
+      -components
     -utils
     index.tsx
 ```
 
-**appRoot**
+**appRoot** - a location where your parent App is located and the routes.
 
-``` -routes ``` where you will place the routes of your components which has a public routes and private routes for authentication
+``` -routes ``` where you will place the routes of your components which has public routes and private routes for authentication
+
+**assets** - more concerned on css, images, media(video, sounds, images etc.) a subset of resources.
+
+**components** - more concerned on globally reusable components.
+
+**constant** - storage of statics functions or values.
+
+**containers** - storage of your page features
+
+  ``` -containerName - a container in which being imported in routes to be used in the app. ```
+
+   ```  -components - a subset of components that are being used for a specific container. ```
+
+***utils*** - This is the place to put files that get copied and pasted between many different projects. Things like vanilla JavaScript functions and classes, higher-order components, and other utilities.
+
 
