@@ -1,4 +1,4 @@
-# Welcome to Robot Coding Wiki!
+# Welcome to Robot Coding!
 
 ## Q: How do I Setup an instance locally?
 
