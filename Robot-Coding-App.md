@@ -107,7 +107,7 @@ In order for naming to be more understandable we recommend it to be more descrip
 #### `className = "delete-button"`
 #### `Id = "test-save-button"`
 ### except for ids that is being use for robot. ex. id="robot-btn-trBuilder"
-### For Folders and Files in component and modules:
+### For Folders and Files in component and containers:
 - it is the same for variables but the **camel case in every words is capitalize** except the index files (index.js, index.scss, index.jsx, etc.).
 #### `Folder: AuctionCard, Files: AuctionCard.jsx`
 
