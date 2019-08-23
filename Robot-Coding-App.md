@@ -17,5 +17,6 @@ In order to run the application we need to install the following:
 * npm run test
 * yarn start
 
-## Best Practices and Standards
+## Folder Structure
+
 
