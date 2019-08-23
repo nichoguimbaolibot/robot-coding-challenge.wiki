@@ -18,5 +18,26 @@ In order to run the application we need to install the following:
 * yarn start
 
 ## Folder Structure
+``` 
+  -src
+    -appRoot
+      -routes
+        -public.routes
+        -private.routes
+    -assets
+      -css
+      -images
+      -sounds
+      -icons
+    -components
+      -globallyReusableComponent
+    -constant
+    -containers
+    -utils
+    index.tsx
+```
 
+**appRoot**
+
+``` -routes ``` where you will place the routes of your components which has a public routes and private routes for authentication
 
